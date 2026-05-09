@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="ARM64" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="MyRender/MyRender.vcxproj" Id="a650fcc3-ba4a-4218-b3f2-ac73b647eea2" />
+</Solution>
